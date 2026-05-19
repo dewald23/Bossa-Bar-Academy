@@ -1,0 +1,6 @@
+{
+  "name": "Bossa Bar Academy Quiz",
+  "description": "A professional quiz app for testing menu specifications and recipe knowledge at Bossa Beverage Academy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
